@@ -1,0 +1,373 @@
+{
+  "main_buildings_of_ateneo_de_davao_university": [
+    {
+      "building_name": "Canisius",
+      "offices": [
+        {
+          "name": "Ateneo Internationalization for Mindanao Office (AIM)",
+          "location": "Canisius Ground Floor",
+          "function": [
+            "Builds international linkages and partnerships",
+            "Promotes student and faculty exchange programs."
+          ]
+        },
+        {
+          "name": "Office of The President",
+          "location": "Canisius Ground Floor",
+          "function": [
+            "Provides leadership and overall direction of the university.",
+            "Represents ADDU in external affairs and partnerships."
+          ]
+        },
+        {
+          "name": "Social Work Field Office",
+          "location": "Canisius Ground Floor",
+          "function": [
+            "Coordinates student field practicum.",
+            "Partners with agencies and communities for placements."
+          ]
+        },
+        {
+          "name": "University Registrar",
+          "location": "Canisius Ground Floor",
+          "function": [
+            "Manages enrollment, grades, and student records.",
+            "Issues official documents (transcripts, certifications, diplomas)."
+          ]
+        }
+      ]
+    },
+    {
+      "building_name": "Community Center of The First Companions (CCFC)",
+      "offices": [
+        {
+          "name": "Campion Hall 1st Floor",
+          "location": "1st Floor",
+          "function": "Houses faculty offices."
+        },
+        {
+          "name": "Campion Hall 2nd Floor",
+          "location": "1st Floor",
+          "function": "Houses additional faculty offices."
+        },
+        {
+          "name": "Office of The Vice President for Higher Education",
+          "location": "7th Floor",
+          "function": [
+            "Oversees colleges and academic programs in higher education.",
+            "Ensures quality teaching, research, and formation."
+          ]
+        },
+        {
+          "name": "Xavier Hall",
+          "location": "8th Floor",
+          "function": "Contains administrative and academic offices."
+        },
+        {
+          "name": "De La Costa Hall (Faculty Departments)",
+          "location": "2nd Floor",
+          "function": "Houses the Offices of the Department Heads."
+        },
+        {
+          "name": "University Chaplain Office",
+          "location": "CCFC Mezzanine Floor",
+          "function": [
+            "Provides spiritual guidance and pastoral care.",
+            "Organizes liturgical services and faith activities."
+          ]
+        }
+      ]
+    },
+    {
+      "building_name": "Del Rosario",
+      "offices": [
+        {
+          "name": "Biology Stockroom",
+          "location": "4th Floor",
+          "function": [
+            "Storage area for Biology laboratories.",
+            "Keeps lab equipment, specimens, and materials for experiments."
+          ]
+        },
+        {
+          "name": "Biological Collections",
+          "location": "4th Floor",
+          "function": [
+            "Repository of preserved biological specimens.",
+            "Used for teaching, research, and reference."
+          ]
+        },
+        {
+          "name": "Chemical Engineering Laboratory",
+          "location": "R204",
+          "function": [
+            "Laboratory for Chemical Engineering students.",
+            "Supports experiments on chemical processes and operations."
+          ]
+        },
+        {
+          "name": "Chemistry Laboratory",
+          "location": [
+            "R506",
+            "R507",
+            "R508",
+            "R509"
+          ],
+          "function": [
+            "Laboratory for Chemistry classes.",
+            "Facilitates hands-on experiments in general and applied chemistry."
+          ]
+        },
+        {
+          "name": "Civil Engineering Laboratory",
+          "location": null,
+          "function": [
+            "Laboratory for Civil Engineering studies.",
+            "Provides facilities for testing materials, structures, and construction methods."
+          ]
+        },
+        {
+          "name": "Computer Laboratory",
+          "location": "R203",
+          "function": [
+            "Laboratory for IT and computer-related courses.",
+            "Equipped with computers and software for programming and simulations."
+          ]
+        },
+        {
+          "name": "Electrical Engineering Laboratory",
+          "location": "R202",
+          "function": [
+            "Laboratory for Electrical Engineering students.",
+            "Used for circuit design, electronics, and power system experiments."
+          ]
+        },
+        {
+          "name": "Physics Department Laboratory",
+          "location": [
+            "R304",
+            "R305",
+            "R306",
+            "R307",
+            "R308",
+            "R309"
+          ],
+          "function": [
+            "Laboratories for Physics courses.",
+            "Hosts experiments in mechanics, electricity and optics."
+          ]
+        }
+      ]
+    },
+    {
+      "building_name": "Dotterweich",
+      "offices": [
+        {
+          "name": "Center of Psychological Extension Research Services (COPERS)",
+          "location": "D204",
+          "function": [
+            "Research and extension center of the Psychology Department.",
+            "Conducts psychological studies and offers community services."
+          ]
+        },
+        {
+          "name": "College of Law",
+          "location": "D101",
+          "function": [
+            "Academic unit for Law students.",
+            "Provides legal education and professional formation."
+          ]
+        },
+        {
+          "name": "Law and Business Library",
+          "location": "D501",
+          "function": [
+            "Specialized library for Law and Business programs.",
+            "Offers resources, references, and study spaces."
+          ]
+        },
+        {
+          "name": "Legal Business",
+          "location": "D203",
+          "function": [
+            "Office linked to Law programs.",
+            "Supports legal education, training, or services."
+          ]
+        },
+        {
+          "name": "Mindanao Law Journal",
+          "location": "D201",
+          "function": [
+            "Publication office of the ADDU College of Law.",
+            "Produces scholarly articles and research on law in Mindanao."
+          ]
+        },
+        {
+          "name": "Physical Plant",
+          "location": "D106",
+          "function": [
+            "Facilities management office.",
+            "Oversees campus infrastructure, utilities, and maintenance."
+          ]
+        },
+        {
+          "name": "Psychology Department",
+          "location": "D206",
+          "function": [
+            "Academic unit for Psychology students.",
+            "Handles teaching, curriculum, and faculty offices."
+          ]
+        },
+        {
+          "name": "Psychology Laboratory",
+          "location": "D202",
+          "function": [
+            "Laboratory for Psychology courses.",
+            "Supports psychological testing, experiments, and training."
+          ]
+        }
+      ]
+    },
+    {
+      "building_name": "Finster",
+      "offices": [
+        {
+          "name": "Alumni Affairs Office",
+          "location": "F100",
+          "function": [
+            "Office for ADDU alumni relations.",
+            "Engages graduates in networking, events, and university support."
+          ]
+        },
+        {
+          "name": "Arrupe Office of Social Formation (AOSF)",
+          "location": [
+            "F201",
+            "F202"
+          ],
+          "function": [
+            "Social formation and community engagement office.",
+            "Organizes student volunteerism, immersions, and service programs."
+          ]
+        },
+        {
+          "name": "Career Center and Alumni Hub",
+          "location": "Finster Ground Floor",
+          "function": [
+            "Office supporting student career development.",
+            "Provides job placement, internships, and alumni career services."
+          ]
+        },
+        {
+          "name": "Confucius Institute",
+          "location": "F200",
+          "function": [
+            "Cultural and educational institute.",
+            "Promotes Chinese language and cultural exchange."
+          ]
+        },
+        {
+          "name": "Matteo Ricci Learning Commons",
+          "location": "F200",
+          "function": [
+            "Integrated learning and resource center.",
+            "Offers library services, study spaces, and collaborative learning areas."
+          ]
+        },
+        {
+          "name": "Multi Purpose Room",
+          "location": "F213",
+          "function": [
+            "Versatile event and activity space.",
+            "Used for meetings, seminars, and student gatherings."
+          ]
+        },
+        {
+          "name": "Electronics Laboratory",
+          "location": "F313",
+          "function": [
+            "Laboratory for Electronics Engineering courses.",
+            "Supports circuit design, testing, and hands-on projects."
+          ]
+        },
+        {
+          "name": "Robotics Laboratory",
+          "location": "F313-ROBO LAB",
+          "function": [
+            "Laboratory for robotics studies and projects.",
+            "Provides tools for 3D Printing, AI, and robotics research."
+          ]
+        },
+        {
+          "name": "School of Nursing Simulation Laboratory",
+          "location": "F4",
+          "function": [
+            "Practical training facility for Nursing students.",
+            "Simulates clinical environments and patient care."
+          ]
+        },
+        {
+          "name": "Nursing Learning Laboratory",
+          "location": "F413",
+          "function": [
+            "Supplemental learning space for Nursing courses.",
+            "Used for skills practice, demonstrations, and instruction."
+          ]
+        },
+        {
+          "name": "Humanities Division",
+          "location": "F513",
+          "function": [
+            "Academic division for Humanities programs.",
+            "Oversees faculty, curriculum, and student formation."
+          ]
+        },
+        {
+          "name": "Research and Innovation Laboratory",
+          "location": "F611",
+          "function": [
+            "University research and development space.",
+            "Supports innovation, prototyping, and interdisciplinary projects."
+          ]
+        },
+        {
+          "name": "University Information and Technology Office (UITO)",
+          "location": "F6",
+          "function": [
+            "Central IT office of the university.",
+            "Manages networks, systems, and digital services."
+          ]
+        },
+        {
+          "name": "Finance and Simulation Computer Laboratory",
+          "location": "F613F",
+          "function": [
+            "Laboratory for Business and Finance programs.",
+            "Provides simulation software for financial analysis and decision-making."
+          ]
+        },
+        {
+          "name": "Finster Auditorium",
+          "location": "F7",
+          "function": [
+            "Large auditorium space.",
+            "Used for assemblies, conferences, and cultural events."
+          ]
+        }
+      ]
+    },
+    {
+      "building_name": "Bellarmine",
+      "offices": [
+        {
+          "name": "Cashier",
+          "location": "1st Floor",
+          "function": [
+            "Financial services office of the university.",
+            "Handles tuition payments, fees, and other monetary transactions."
+          ]
+        }
+      ]
+    }
+  ]
+}

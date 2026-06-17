@@ -1,0 +1,117 @@
+{
+    "University Name": "Ateneo de Davao University",
+    "Summary": "The Ateneo de Davao University is a Catholic Jesuit and Filipino University located in Davao City, offering Grade School, Highschool, and tertiary education. Feel free to ask me more about the university.",
+    "Location": "Jacinto Street",
+    "Enrollment and Admissions": {
+      "Enrollment Process": {
+        "Step 1: Entrance Exam": {
+          "Registration form": "Please contact Admission",
+          "Fee": "500PHP"
+        },
+        "Step 2: Release of Results": "Will be sent via email",
+        "Step 3: Enrollment": "Enrollment process will be sent via email"
+      },
+      "Contact": {
+        "Phone": "221 2411",
+        "Local": "8303",
+        "Email": "admission@addu.edu.ph"
+      }
+    },
+    "Finance Office": {
+      "Tuition": "Tuition fees vary from each program and are subject to change. Please contact the finance office for more information.",
+      "Contact": {
+        "Email": "finance.addu.edu.ph"
+      }
+    },
+    "Schools": {
+      "School of Arts and Sciences(SAS)": [
+          "AB Anthropology - Academic Research",
+          "AB Anthropology - Community Development / Social Enterprise",
+          "AB Anthropology - IP Education",
+          "AB Anthropology - Medical Anthropology",
+          "AB Anthropology - Pre Law",
+          "AB - Communication",
+          "AB - Development Studies",
+          "AB - Economics",
+          "AB - English Language",
+          "AB IS - Minor in Language and Literature",
+          "AB IS - Minor in Media and Business",
+          "AB IS - Minor in Media and Philosophy",
+          "AB IS - Minor in American Studies",
+          "AB IS - Minor in Asian Studies",
+          "AB IS - Minor in Islamic Studies",
+          "AB - Philosophy",
+          "AB - Major in Political Studies",
+          "AB - Major in Psychology",
+          "AB - Major in Sociology"
+        ]
+      ,
+      "School of Business and Governance(SBG)": [
+        
+          "Bachelor of Public Management",
+          "BS Accountancy",
+          "BS Accounting Technology",
+          "BS Business Management",
+          "BS Entrepreneurship",
+          "BS Entrepreneurship - Major in Agri-Business",
+          "BS Finance",
+          "BS Human Resource Development and Management",
+          "BS Marketing"
+        ]
+      ,
+      "School of Education(SOE)": [
+          "Bachelor of Early Childhood Education",
+          "Bachelor of Elementary Education",
+          "Bachelor of Secondary Education - Major in English",
+          "Bachelor of Secondary Education - Major in Science",
+          "Bachelor of Secondary Education - Major in Social Studies"
+        ]
+      ,
+      "School of Engineering and Architecture(SEA)": {
+        "Programs or Courses": [
+          "BS Aerospace Engineering",
+          "BS Architecture",
+          "BS Chemical Engineering",
+          "BS Civil Engineering",
+          "BS Computer Engineering",
+          "BS Electrical Engineering",
+          "BS Electronics Engineering",
+          "BS Industrial Engineering",
+          "BS Mechanical Engineering",
+          "BS Robotics Engineering"
+      ]},
+      "School of Nursing(SON)": {
+        "Programs or Courses": [
+          "BS in Nursing"
+        ]
+      }
+    },
+    "Facilities Available": {
+      "Top Facilities": [
+        "Martin Hall",
+        "CCFC Kalungsod Hall",
+        "His-Flex",
+        "Laboratories - Nursing",
+        "Arrupe Hall",
+        "Gym & Pool"
+      ]
+    },
+    "Faculty and Staff": {
+      "President": "Karel S. San Juan, SJ"
+    },
+    "Scholarships": {
+      "Types": [
+        "Grant in Aid (GIA)",
+        "Working Student Program (WSP)",
+        "Jubilee Scholarship Fund (JSF)"
+      ],
+      "Contact": {
+        "Email": "scholarship@addu.edu.ph"
+      }
+    },
+    "Vision and Mission": {
+      "Vision": "The Ateneo de Davao University is a Catholic, Jesuit, and Filipino University. As a university it is a community engaged in excellent instruction and formation, robust research, and vibrant community service. As Catholic, it proceeds ex corde ecclesiae, from the heart of the Church. As Jesuit, it appropriates the mission of the Society of Jesus and the spirituality of St. Ignatius of Loyola. As Filipino, it contributes to and serves Mindanao",
+      "Mission": "It participates in the reconciliation by the Father of humanity with Himself of human beings with one another, of humanity with the environment. It strengthens faith. It promotes humane humanity. It engages in intercultural, interreligious, and inter-ideological dialogue especially in Mindanao. It responds to the needs of the Bangsamoro, the Bangsamoro Autonomous Region in Muslim Mindanao, as well as the needs of Lumad communities. It promotes the creation of wealth and its equitable distribution. It strengthens its science and technology instruction, research, and technopreneurship in Mindanao. It promotes cultural understanding and friendship with its Asian neighbors. It promotes lifelong learning and the dialogue between academe and the world of work. It protects and promotes the environment as “our common home.” It develops ADDU sui generis leaders who appropriate this mission for life. It treasures and works with its alumni."
+    }
+  }
+  
